@@ -1,0 +1,1 @@
+Learn how to ask smart questions: http://catb.org/~esr/faqs/smart-questions.html
