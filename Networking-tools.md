@@ -1,0 +1,4 @@
+Ping
+nping
+traceroute
+tracepath
