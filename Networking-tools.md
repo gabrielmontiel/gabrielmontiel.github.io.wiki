@@ -1,4 +1,4 @@
-Ping
-nping
-traceroute
-tracepath
+* Ping
+* nping
+* traceroute
+* tracepath
