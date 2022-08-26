@@ -12,10 +12,17 @@ Serverless functions
 My future Research: 
 
 -API generation tools
+
 -Ansible
+
 -Chef
+
 -Puppet
+
 -Helm (Containers, K8)
+
 -Kubernetes
+
 -CircleCI 
+
 -Jenkins (Heard its obsolete --> CircleCI)
