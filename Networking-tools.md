@@ -6,3 +6,5 @@
 * Wireshark: GUI tool to Capture Packets
 * tcpdump: CLI tool to capture packets
 * nslookup: DNS utility to resolve domains.
+* ss: CLI command to see active connections.
+useful with ss -p to see which process spawned the connection
