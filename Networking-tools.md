@@ -8,3 +8,5 @@
 * nslookup: DNS utility to resolve domains.
 * ss: CLI command to see active connections.
 useful with ss -p to see which process spawned the connection
+
+* curl / wget: CLI Tool to Connect to HTTP/HTTPs Servers 
