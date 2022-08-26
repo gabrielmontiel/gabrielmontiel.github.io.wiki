@@ -1,4 +1,7 @@
-* Ping
-* nping
-* traceroute
-* tracepath
+* Ping: test routing and connectivity trough ICMP
+* nping: Ping but more capabilities as TCP connections
+* traceroute: See hops in communication
+* tracepath.
+
+* Wireshark: GUI tool to Capture Packets
+* tcpdump: CLI tool to capture packets
